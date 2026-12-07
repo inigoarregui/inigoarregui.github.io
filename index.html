@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Dr. Iñigo Arregui</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: blue;
+      color: light-dark(blue, inherit);
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+</head>
+<body>
+<style>
+  /* Reduce space above and below headings */
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: 16px;
+    margin-bottom: 8px;
+  }
+
+  a {
+    color: #00008B;
+    text-decoration: none;
+  }
+
+  /* Reduce space between paragraphs */
+  p {
+    margin-top: 0;
+    margin-bottom: 15px;
+  }
+
+  /* Reduce space around horizontal rules (---) */
+  hr {
+    margin: 16px 0;
+  }
+</style>
+<h1 id="dr.-iñigo-arregui">Dr. Iñigo Arregui</h1>
+<hr />
+<p><strong>Staff Researcher</strong>
+<a href="https://www.iac.es/" target="_blank">Instituto de Astrofísica
+de Canarias</a><br />
+<strong>Editor-in-Chief</strong>
+<a href="https://link.springer.com/journal/11207" target="_blank"><em>Solar
+Physics</em></a><br />
+<strong>Teaching
+Collaborator</strong><a href="https://www.ull.es/en/" target="_blank">Universidad
+de La Laguna</a></p>
+<p>I am a physicist with academic background in plasma physics and
+theoretical fluid dynamics. I combine magnetohydrodynamics and
+probabilistic reasoning to study the physical conditions and dynamics of
+the magnetised plasma in the solar atmosphere.</p>
+<h2 id="research"><span style="color: gray;">Research</span></h2>
+<p>My research focuses on the design and use of Bayesian techniques for
+parameter inference and model comparison in solar coronal seismology. We
+have successfully applied them to the inference of magnetic field
+strength and plasma density in local and global coronal seismology,
+prominence seismology, plasma structuring, damping mechanisms, and
+evidence about Kelvin-Helmholtz instability-induced turbulence.</p>
+<h2 id="key-words"><span style="color: gray;">Key words</span></h2>
+<p>Coronal seismology - magnetohydrodynamic waves - probabilistic
+inference - conditional probability - Bayes theorem - likelihood
+function - marginal likelihood - Bayes factor</p>
+<h2 id="selected-publications"><span style="color: gray;">Selected
+publications</span></h2>
+<h3 id="reviews"><span
+style="color: maroon;"><strong><em>Reviews</em></strong></span></h3>
+<p><strong>Coronal heating</strong><br />
+I. Arregui, T. Van Doorsselaere, <em>Magnetohydrodynamic Processes in
+Solar Plasmas</em>, 2024. <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<p><strong>Recent applications of Bayesian methods to the solar
+corona</strong><br />
+I. Arregui, <em>Front. Astron. Space Sci.</em>, 2022. <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<p><strong>Bayesian coronal seismology</strong><br />
+I. Arregui, <em>Advances in Space Research</em>, 2018. <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<p><strong>Prominence oscillations</strong><br />
+I. Arregui, R. Oliver, J. L. Ballester, <em>Living Rev. Solar
+Phys.</em>, 2012; 2018 <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<p><strong>Wave heating of the solar atmosphere</strong><br />
+I. Arregui, <em>Phil. Trans. R. Soc. A</em>, 2015. <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<p><strong>Damping mechanisms for oscillations in
+prominences</strong><br />
+I. Arregui, J.L. Ballester, <em>Space Science Reviews</em>, 2011. <a
+href="https://doi.org/10.1038/example1">Read</a></p>
+<h3 id="articles"><span
+style="color: maroon;"><strong><em>Articles</em></strong></span></h3>
+<p><strong>A comparison of pendulum models for large-amplitude
+prominence oscillations</strong><br />
+I. Arregui. <em>Astronomy &amp; Astrophysics</em>, 2026. <a
+href="">Read</a></p>
+<p><strong>Bayesian evidence for two slow-wave damping models in hot
+coronal loops</strong> I. Arregui, D. Y. Kolotkov, V. M. Nakariakov.
+<em>Astronomy &amp; Astrophysics</em>, 2023. <a href="">Read</a></p>
+<p><strong>Methodology for predicting the probability distribution of
+the amplitude of Solar Cycle 25</strong> I. Arregui, Solar Physics,
+2022. [DOI]</p>
+<p><strong>Bayesian evidence for a nonlinear damping model for coronal
+Loop Oscillations</strong> I. Arregui, The Astrophysical Journal
+Letters, 2021. [DOI]</p>
+<p><strong>Inference of magnetic field strength and density from damped
+transverse coronal waves</strong> I. Arregui, M. Montes-Solis, &amp; A.
+Asensio Ramos, Astronomy and Astrophysics, 2019. [DOI]</p>
+<p><strong>No unique solution to the seismological problem of standing
+MHD waves</strong><br />
+I. Arregui &amp; M. Goossens, Astronomy and Astrophysics, 2019.
+[DOI]</p>
+<p><strong>Model comparison for the density structure across solar
+coronal waveguides</strong><br />
+I. Arregui, R. Soler, &amp; A. Asensio Ramos, The Astrophysical Journal,
+2015. [DOI]</p>
+<p><strong>Model comparison for the density structure along solar
+prominence threads</strong><br />
+I. Arregui &amp; R. Soler, Astronomy and Astrophysics, 2015. [DOI]</p>
+<p><strong>Determination of the cross-field density structuring in
+coronal waveguides using the damping of transverse waves</strong><br />
+I. Arregui &amp; A. Asensio Ramos, Astronomy and Astrophysics, 2014.
+[DOI]</p>
+<p><strong>Determination of transverse density structuring from
+propagating magnetohydrodynamic waves in the solar
+atmosphere</strong><br />
+I. Arregui, A. Asensio Ramos, &amp; D. J. Pascoe, The Astrophysical
+Journal Letters, 2013. [DOI]</p>
+<p><strong>Bayesian analysis of multiple harmonic oscillations in the
+solar corona</strong><br />
+I. Arregui, A. Asensio Ramos, &amp; A. J. D´ıaz, The Astrophysical
+Journal Letters, 2013. [DOI]</p>
+<p><strong>Bayesian magnetohydrodynamic seismology of coronal
+loops</strong><br />
+I. Arregui, A. Asensio Ramos, The Astrophysical Journal, 2011. [DOI]</p>
+<p><strong>Damping of fast magnetohydrodynamic oscillations in quiescent
+filament threads</strong><br />
+I. Arregui, J. Terradas, R. Oliver, J.L. Ballester, The Astrophysical
+Journal Letters, 2008 [DOI]</p>
+<p><strong>On the scaling of the damping time for resonantly damped
+oscillations in coronal loops</strong> I. Arregui, J.L. Ballester, and
+M. Goossens, The Astrophysical Journal Letters, 2008. [DOI]</p>
+<p><strong>MHD seismology of coronal loops using the period and damping
+of quasi-mode kink oscillations</strong><br />
+I. Arregui, J. Andries, T. Van Doorsselaere, M. Goossens, and S. Poedts,
+Astronomy and Astrophysics, 2007. [DOI]</p>
+<p><strong>Magnetohydrodynamic waves in sheared coronal
+arcades</strong><br />
+I. Arregui, R. Oliver, J.L. Ballester, Astronomy and Astrophysics, 2004.
+[DOI]</p>
+<p><strong>Coupling of fast and Alfvén waves</strong></p>
+<h2 id="quotes"><span style="color: gray;">Quotes</span></h2>
+<blockquote>
+<p>“Seeing is not a direct apprehension of reality, as we often like to
+pretend. Quite the contrary: seeing is inference from incomplete
+information.”<br />
+E.T. Jaynes - <em>Probability Theory: The Logic of Science</em> (2003,
+p. 133)</p>
+</blockquote>
+<blockquote>
+<p>“In science we never know any theory of nature is absolutely true
+because our reasoning is based on incomplete information. Our
+conclusions are at best probabilities.”<br />
+Phil Gregory - <em>Bayesian Astrophysics</em> (2014)</p>
+</blockquote>
+<blockquote>
+<p>“If your experiment needs statistics you ought to have done a better
+experiment”<br />
+Lord Rutherford</p>
+</blockquote>
+<blockquote>
+<p>“What the use of P [the significance level] implies, therefore, is
+that a hypothesis that may be true may be rejected because it has not
+predicted observable results that have not occurred. This seems a
+remarkable procedure.”<br />
+Sir Harold Jeffreys - <em>Theory of Probability</em> (1939, p. 316)</p>
+</blockquote>
+<blockquote>
+<p>“Far better an approximate answer to the right question, which is
+often vague, than an exact answer to the wrong question, which can
+always be made precise.”<br />
+John W. Tukey - <em>The Future of Data Analysis</em> (1962)</p>
+</blockquote>
+<p><br></p>
+<p>Built with <a href="https://coteditor.com">CotEditor</a> and <a
+href="https://pandoc.org">Pandoc</a>. <em>Last updated, 5 December
+2026</em>.</p>
+</body>
+</html>
