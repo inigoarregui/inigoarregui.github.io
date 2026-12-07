@@ -1,4 +1,4 @@
-# Dr. Iñigo Arregui
+# Dr Iñigo Arregui
 
 ***
 **Staff Researcher** <a href="https://www.iac.es/" target="_blank">Instituto de Astrofísica de Canarias</a>  
