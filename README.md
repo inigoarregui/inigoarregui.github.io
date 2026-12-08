@@ -1,7 +1,7 @@
 # Dr Iñigo Arregui
 
 ***
-**Staff Researcher** <a href="https://www.iac.es/" target="_blank">Instituto de Astrofísica de Canarias</a>  
+**Researcher** <a href="https://www.iac.es/" target="_blank">Instituto de Astrofísica de Canarias</a>  
 **Editor-in-Chief** <a href="https://link.springer.com/journal/11207" target="_blank">*Solar Physics*</a>  
 **Teaching Collaborator**<a href="https://www.ull.es/en/" target="_blank"> Universidad de La Laguna</a>
   
